@@ -372,3 +372,5 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-11-27 14:30:43,SPY,CALL,OTM,95%,,VICENTE_LUZ,74351,VL-74351-SPY-C,descartada,direccion_ambigua,,730,2026-11-27,4,0,4,mayusculas,
 2026-11-27 14:30:43,SPY,PUT,OTM,95%,,VICENTE_LUZ,74351,VL-74351-SPY-P,descartada,direccion_ambigua,,722,2026-11-27,9,0,4,mayusculas,
 2026-11-27 17:09:39,AMZN,CALL,OTM,95%,,VICENTE_LUZ,74361,VL-74361-AMZN-C,valida,,,270,2026-12-04,1,0,4,minusculas,
+2026-11-30 14:12:19,AAPL,CALL,OTM,95%,,VICENTE_LUZ,74404,VL-74404-AAPL-C,valida,,,370,2026-12-11,2,0,4,mayusculas,
+2026-11-30 15:19:54,GS,CALL,OTM,95%,,VICENTE_LUZ,74407,VL-74407-GS-C,valida,,,840,2026-12-18,1,0,4,cashtag,
