@@ -282,6 +282,7 @@ AFJKU,N,nasdaqtrader:nasdaqtraded.txt
 AFK,Y,nasdaqtrader:nasdaqtraded.txt
 AFL,N,nasdaqtrader:nasdaqtraded.txt
 AFLG,Y,nasdaqtrader:nasdaqtraded.txt
+AFLR,Y,nasdaqtrader:nasdaqtraded.txt
 AFMC,Y,nasdaqtrader:nasdaqtraded.txt
 AFOS,Y,nasdaqtrader:nasdaqtraded.txt
 AFRI,N,nasdaqtrader:nasdaqtraded.txt
@@ -893,7 +894,6 @@ ATHS,N,nasdaqtrader:nasdaqtraded.txt
 ATHX,Y,nasdaqtrader:nasdaqtraded.txt
 ATI,N,nasdaqtrader:nasdaqtraded.txt
 ATLC,N,nasdaqtrader:nasdaqtraded.txt
-ATLCL,N,nasdaqtrader:nasdaqtraded.txt
 ATLCP,N,nasdaqtrader:nasdaqtraded.txt
 ATLCZ,N,nasdaqtrader:nasdaqtraded.txt
 ATLO,N,nasdaqtrader:nasdaqtraded.txt
@@ -1306,6 +1306,7 @@ BFIX,Y,nasdaqtrader:nasdaqtraded.txt
 BFJA,Y,nasdaqtrader:nasdaqtraded.txt
 BFJL,Y,nasdaqtrader:nasdaqtraded.txt
 BFLB,Y,nasdaqtrader:nasdaqtraded.txt
+BFLR,N,nasdaqtrader:nasdaqtraded.txt
 BFLX,Y,nasdaqtrader:nasdaqtraded.txt
 BFLY,N,nasdaqtrader:nasdaqtraded.txt
 BFOC,Y,nasdaqtrader:nasdaqtraded.txt
@@ -1601,7 +1602,6 @@ BOTJ,N,nasdaqtrader:nasdaqtraded.txt
 BOTT,Y,nasdaqtrader:nasdaqtraded.txt
 BOTZ,Y,nasdaqtrader:nasdaqtraded.txt
 BOUT,Y,nasdaqtrader:nasdaqtraded.txt
-BOW,N,nasdaqtrader:nasdaqtraded.txt
 BOX,N,nasdaqtrader:nasdaqtraded.txt
 BOXA,Y,nasdaqtrader:nasdaqtraded.txt
 BOXL,N,nasdaqtrader:nasdaqtraded.txt
@@ -2083,7 +2083,6 @@ CDP,N,nasdaqtrader:nasdaqtraded.txt
 CDPI,Y,nasdaqtrader:nasdaqtraded.txt
 CDRE,N,nasdaqtrader:nasdaqtraded.txt
 CDRO,N,nasdaqtrader:nasdaqtraded.txt
-CDROW,N,nasdaqtrader:nasdaqtraded.txt
 CDT,N,nasdaqtrader:nasdaqtraded.txt
 CDTG,N,nasdaqtrader:nasdaqtraded.txt
 CDTTW,N,nasdaqtrader:nasdaqtraded.txt
@@ -2480,7 +2479,6 @@ COPR,N,nasdaqtrader:nasdaqtraded.txt
 COPR.W,N,nasdaqtrader:nasdaqtraded.txt
 COPX,Y,nasdaqtrader:nasdaqtraded.txt
 COPY,Y,nasdaqtrader:nasdaqtraded.txt
-COPZ,Y,nasdaqtrader:nasdaqtraded.txt
 COR,N,nasdaqtrader:nasdaqtraded.txt
 CORB,Y,nasdaqtrader:nasdaqtraded.txt
 CORD,Y,nasdaqtrader:nasdaqtraded.txt
@@ -3292,7 +3290,6 @@ DUSG,Y,nasdaqtrader:nasdaqtraded.txt
 DUSL,Y,nasdaqtrader:nasdaqtraded.txt
 DUST,Y,nasdaqtrader:nasdaqtraded.txt
 DUTY,Y,nasdaqtrader:nasdaqtraded.txt
-DV,N,nasdaqtrader:nasdaqtraded.txt
 DVA,N,nasdaqtrader:nasdaqtraded.txt
 DVDN,Y,nasdaqtrader:nasdaqtraded.txt
 DVGR,Y,nasdaqtrader:nasdaqtraded.txt
@@ -3363,7 +3360,6 @@ EBF,N,nasdaqtrader:nasdaqtraded.txt
 EBI,Y,nasdaqtrader:nasdaqtraded.txt
 EBIT,Y,nasdaqtrader:nasdaqtraded.txt
 EBIZ,Y,nasdaqtrader:nasdaqtraded.txt
-EBMT,N,nasdaqtrader:nasdaqtraded.txt
 EBND,Y,nasdaqtrader:nasdaqtraded.txt
 EBON,N,nasdaqtrader:nasdaqtraded.txt
 EBS,N,nasdaqtrader:nasdaqtraded.txt
@@ -4333,7 +4329,6 @@ FNG,Y,nasdaqtrader:nasdaqtraded.txt
 FNGD,N,nasdaqtrader:nasdaqtraded.txt
 FNGG,Y,nasdaqtrader:nasdaqtraded.txt
 FNGO,N,nasdaqtrader:nasdaqtraded.txt
-FNGR,N,nasdaqtrader:nasdaqtraded.txt
 FNGS,Y,nasdaqtrader:nasdaqtraded.txt
 FNGU,Y,nasdaqtrader:nasdaqtraded.txt
 FNK,Y,nasdaqtrader:nasdaqtraded.txt
@@ -5204,7 +5199,6 @@ HCOP,Y,nasdaqtrader:nasdaqtraded.txt
 HCOW,Y,nasdaqtrader:nasdaqtraded.txt
 HCRB,Y,nasdaqtrader:nasdaqtraded.txt
 HCSG,N,nasdaqtrader:nasdaqtraded.txt
-HCTI,N,nasdaqtrader:nasdaqtraded.txt
 HCWB,N,nasdaqtrader:nasdaqtraded.txt
 HCXY,N,nasdaqtrader:nasdaqtraded.txt
 HD,N,nasdaqtrader:nasdaqtraded.txt
@@ -5422,6 +5416,7 @@ HTHT,N,nasdaqtrader:nasdaqtraded.txt
 HTLD,N,nasdaqtrader:nasdaqtraded.txt
 HTLM,N,nasdaqtrader:nasdaqtraded.txt
 HTO,N,nasdaqtrader:nasdaqtraded.txt
+HTOEU,N,nasdaqtrader:nasdaqtraded.txt
 HTOO,N,nasdaqtrader:nasdaqtraded.txt
 HTRB,Y,nasdaqtrader:nasdaqtraded.txt
 HTT,N,nasdaqtrader:nasdaqtraded.txt
@@ -5522,7 +5517,6 @@ HYUP,Y,nasdaqtrader:nasdaqtraded.txt
 HYXF,Y,nasdaqtrader:nasdaqtraded.txt
 HYZD,Y,nasdaqtrader:nasdaqtraded.txt
 HZN,N,nasdaqtrader:nasdaqtraded.txt
-HZO,N,nasdaqtrader:nasdaqtraded.txt
 IA,N,nasdaqtrader:nasdaqtraded.txt
 IACL,Y,nasdaqtrader:nasdaqtraded.txt
 IACO,N,nasdaqtrader:nasdaqtraded.txt
@@ -5941,9 +5935,6 @@ IPAV,Y,nasdaqtrader:nasdaqtraded.txt
 IPAY,Y,nasdaqtrader:nasdaqtraded.txt
 IPB,Y,nasdaqtrader:nasdaqtraded.txt
 IPDN,N,nasdaqtrader:nasdaqtraded.txt
-IPFX,N,nasdaqtrader:nasdaqtraded.txt
-IPFXU,N,nasdaqtrader:nasdaqtraded.txt
-IPFXW,N,nasdaqtrader:nasdaqtraded.txt
 IPGP,N,nasdaqtrader:nasdaqtraded.txt
 IPHA,N,nasdaqtrader:nasdaqtraded.txt
 IPHX,N,nasdaqtrader:nasdaqtraded.txt
@@ -6085,6 +6076,7 @@ IVAL,Y,nasdaqtrader:nasdaqtraded.txt
 IVDA,N,nasdaqtrader:nasdaqtraded.txt
 IVDAW,N,nasdaqtrader:nasdaqtraded.txt
 IVE,Y,nasdaqtrader:nasdaqtraded.txt
+IVEA,Y,nasdaqtrader:nasdaqtraded.txt
 IVEP,Y,nasdaqtrader:nasdaqtraded.txt
 IVES,Y,nasdaqtrader:nasdaqtraded.txt
 IVF,N,nasdaqtrader:nasdaqtraded.txt
@@ -6439,7 +6431,6 @@ KDVD,Y,nasdaqtrader:nasdaqtraded.txt
 KE,N,nasdaqtrader:nasdaqtraded.txt
 KEAT,Y,nasdaqtrader:nasdaqtraded.txt
 KEEL,N,nasdaqtrader:nasdaqtraded.txt
-KEEX,Y,nasdaqtrader:nasdaqtraded.txt
 KELYA,N,nasdaqtrader:nasdaqtraded.txt
 KELYB,N,nasdaqtrader:nasdaqtraded.txt
 KEMQ,Y,nasdaqtrader:nasdaqtraded.txt
@@ -8241,6 +8232,7 @@ OBE,N,nasdaqtrader:nasdaqtraded.txt
 OBIL,Y,nasdaqtrader:nasdaqtraded.txt
 OBIO,N,nasdaqtrader:nasdaqtraded.txt
 OBK,N,nasdaqtrader:nasdaqtraded.txt
+OBMT,N,nasdaqtrader:nasdaqtraded.txt
 OBND,Y,nasdaqtrader:nasdaqtraded.txt
 OBOR,Y,nasdaqtrader:nasdaqtraded.txt
 OBT,N,nasdaqtrader:nasdaqtraded.txt
@@ -8584,7 +8576,6 @@ PARA,N,nasdaqtrader:nasdaqtraded.txt
 PARAW,N,nasdaqtrader:nasdaqtraded.txt
 PARK,N,nasdaqtrader:nasdaqtraded.txt
 PARR,N,nasdaqtrader:nasdaqtraded.txt
-PASG,N,nasdaqtrader:nasdaqtraded.txt
 PASW,N,nasdaqtrader:nasdaqtraded.txt
 PATH,N,nasdaqtrader:nasdaqtraded.txt
 PATK,N,nasdaqtrader:nasdaqtraded.txt
@@ -8631,7 +8622,6 @@ PBJ,Y,nasdaqtrader:nasdaqtraded.txt
 PBJA,Y,nasdaqtrader:nasdaqtraded.txt
 PBJL,Y,nasdaqtrader:nasdaqtraded.txt
 PBJN,Y,nasdaqtrader:nasdaqtraded.txt
-PBK,N,nasdaqtrader:nasdaqtraded.txt
 PBL,Y,nasdaqtrader:nasdaqtraded.txt
 PBLS,N,nasdaqtrader:nasdaqtraded.txt
 PBM,N,nasdaqtrader:nasdaqtraded.txt
@@ -8996,6 +8986,7 @@ PORT.W,N,nasdaqtrader:nasdaqtraded.txt
 POST,N,nasdaqtrader:nasdaqtraded.txt
 POW,Y,nasdaqtrader:nasdaqtraded.txt
 POWA,Y,nasdaqtrader:nasdaqtraded.txt
+POWB,N,nasdaqtrader:nasdaqtraded.txt
 POWI,N,nasdaqtrader:nasdaqtraded.txt
 POWL,N,nasdaqtrader:nasdaqtraded.txt
 POWR,Y,nasdaqtrader:nasdaqtraded.txt
@@ -9392,6 +9383,8 @@ QSIG,Y,nasdaqtrader:nasdaqtraded.txt
 QSIX,Y,nasdaqtrader:nasdaqtraded.txt
 QSML,Y,nasdaqtrader:nasdaqtraded.txt
 QSOL,Y,nasdaqtrader:nasdaqtraded.txt
+QSPC,N,nasdaqtrader:nasdaqtraded.txt
+QSPC.W,N,nasdaqtrader:nasdaqtraded.txt
 QSPT,Y,nasdaqtrader:nasdaqtraded.txt
 QSR,N,nasdaqtrader:nasdaqtraded.txt
 QSU,Y,nasdaqtrader:nasdaqtraded.txt
@@ -9494,7 +9487,6 @@ RBTX,Y,nasdaqtrader:nasdaqtraded.txt
 RBUF,Y,nasdaqtrader:nasdaqtraded.txt
 RC,N,nasdaqtrader:nasdaqtraded.txt
 RCAT,N,nasdaqtrader:nasdaqtraded.txt
-RCAX,Y,nasdaqtrader:nasdaqtraded.txt
 RCBC,N,nasdaqtrader:nasdaqtraded.txt
 RCD,N,nasdaqtrader:nasdaqtraded.txt
 RCEL,N,nasdaqtrader:nasdaqtraded.txt
@@ -9723,6 +9715,7 @@ RMSG,N,nasdaqtrader:nasdaqtraded.txt
 RMSGW,N,nasdaqtrader:nasdaqtraded.txt
 RMT,N,nasdaqtrader:nasdaqtraded.txt
 RMTI,N,nasdaqtrader:nasdaqtraded.txt
+RMTX,N,nasdaqtrader:nasdaqtraded.txt
 RNA,N,nasdaqtrader:nasdaqtraded.txt
 RNAC,N,nasdaqtrader:nasdaqtraded.txt
 RNAQ,N,nasdaqtrader:nasdaqtraded.txt
@@ -9934,7 +9927,6 @@ SACH,N,nasdaqtrader:nasdaqtraded.txt
 SAEN,N,nasdaqtrader:nasdaqtraded.txt
 SAFE,N,nasdaqtrader:nasdaqtraded.txt
 SAFT,N,nasdaqtrader:nasdaqtraded.txt
-SAFX,N,nasdaqtrader:nasdaqtraded.txt
 SAGP,Y,nasdaqtrader:nasdaqtraded.txt
 SAGT,N,nasdaqtrader:nasdaqtraded.txt
 SAGU,N,nasdaqtrader:nasdaqtraded.txt
@@ -10559,7 +10551,6 @@ SOUL.U,N,nasdaqtrader:nasdaqtraded.txt
 SOUN,N,nasdaqtrader:nasdaqtraded.txt
 SOUNW,N,nasdaqtrader:nasdaqtraded.txt
 SOUX,Y,nasdaqtrader:nasdaqtraded.txt
-SOVF,Y,nasdaqtrader:nasdaqtraded.txt
 SOWG,N,nasdaqtrader:nasdaqtraded.txt
 SOXL,Y,nasdaqtrader:nasdaqtraded.txt
 SOXQ,Y,nasdaqtrader:nasdaqtraded.txt
@@ -11861,8 +11852,6 @@ VAC,N,nasdaqtrader:nasdaqtraded.txt
 VAI,N,nasdaqtrader:nasdaqtraded.txt
 VAIC,Y,nasdaqtrader:nasdaqtraded.txt
 VAIE,Y,nasdaqtrader:nasdaqtraded.txt
-VAL,N,nasdaqtrader:nasdaqtraded.txt
-VAL.W,N,nasdaqtrader:nasdaqtraded.txt
 VALE,N,nasdaqtrader:nasdaqtraded.txt
 VALN,N,nasdaqtrader:nasdaqtraded.txt
 VALQ,Y,nasdaqtrader:nasdaqtraded.txt
@@ -12175,7 +12164,6 @@ VUSI,Y,nasdaqtrader:nasdaqtraded.txt
 VUSV,Y,nasdaqtrader:nasdaqtraded.txt
 VUZI,N,nasdaqtrader:nasdaqtraded.txt
 VV,Y,nasdaqtrader:nasdaqtraded.txt
-VVOS,N,nasdaqtrader:nasdaqtraded.txt
 VVPL,Y,nasdaqtrader:nasdaqtraded.txt
 VVR,N,nasdaqtrader:nasdaqtraded.txt
 VVV,N,nasdaqtrader:nasdaqtraded.txt
@@ -12727,6 +12715,7 @@ YAAS,N,nasdaqtrader:nasdaqtraded.txt
 YALA,N,nasdaqtrader:nasdaqtraded.txt
 YALL,Y,nasdaqtrader:nasdaqtraded.txt
 YANG,Y,nasdaqtrader:nasdaqtraded.txt
+YANT,Y,nasdaqtrader:nasdaqtraded.txt
 YARW,N,nasdaqtrader:nasdaqtraded.txt
 YASX,Y,nasdaqtrader:nasdaqtraded.txt
 YB,N,nasdaqtrader:nasdaqtraded.txt
