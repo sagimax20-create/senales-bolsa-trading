@@ -285,7 +285,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-05 12:16:43",
+  "prices_last_fetch": "2026-12-05 20:42:36",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -296,7 +296,7 @@
   },
   "reprocessed_at": "2026-11-24 15:19:10",
   "symbols_updated_at": "2026-12-01 06:13:48",
-  "telegram_last_message_id": 74567,
+  "telegram_last_message_id": 74570,
   "vl_notified": [
     "VICENTE_LUZ|VL-72882-FCX-C|vl",
     "VICENTE_LUZ|VL-72887-MSFT-C|vl",
