@@ -285,7 +285,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-05 03:10:34",
+  "prices_last_fetch": "2026-12-05 12:16:43",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -359,6 +359,7 @@
     "VICENTE_LUZ|VL-74422-TQQQ-C|vl",
     "VICENTE_LUZ|VL-74423-TSLL-C|vl",
     "VICENTE_LUZ|VL-74426-SLV-C|vl",
-    "VICENTE_LUZ|VL-74464-SPY-C|vl"
+    "VICENTE_LUZ|VL-74464-SPY-C|vl",
+    "VICENTE_LUZ|VL-74515-KLAR-C|vl"
   ]
 }
