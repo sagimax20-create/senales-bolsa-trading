@@ -928,3 +928,11 @@
 2026-12-07 22:47:20,258 [INFO] Script 4: 181 operaciones {'closed': 162, 'open': 19}; 60 congeladas; 0 con error
 2026-12-07 22:47:20,352 [INFO] Script 5: hitos.md actualizado; Vicente Luz: 178 señales
 2026-12-07 22:47:20,825 [INFO] Script 8: 1 de 1 niveles nuevos avisados por Telegram
+2026-12-08 07:56:03,098 [INFO] Script 0: lista de simbolos actualizada (12899 simbolos)
+2026-12-08 07:56:04,929 [WARNING] No pude resolver 'alertas_bolsa_vicente_luz' (ValueError); busco por titulo en tus dialogos
+2026-12-08 07:56:05,223 [INFO] Canal encontrado por titulo: Alertas de Bolsa de Valores Vicente Luz
+2026-12-08 07:56:06,317 [INFO] Script 1: 5 mensajes nuevos, 0 señales validas (0 descartadas)
+2026-12-08 07:56:06,426 [INFO] Script 2: Gravity Zone suspendido (docs/ADENDA-02-GRAVITY.md); sin evaluacion
+2026-12-08 07:56:20,704 [INFO] Script 3 (todos): 60 tickers, 0 velas nuevas; fallidos: ninguno
+2026-12-08 07:56:22,391 [INFO] Script 4: 181 operaciones {'closed': 162, 'open': 19}; 73 congeladas; 0 con error
+2026-12-08 07:56:22,504 [INFO] Script 5: hitos.md actualizado; Vicente Luz: 178 señales
