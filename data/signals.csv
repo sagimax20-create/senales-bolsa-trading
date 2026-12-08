@@ -418,3 +418,7 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-07 20:20:18,CRWD,CALL,OTM,95%,,VICENTE_LUZ,74607,VL-74607-CRWD-C,descartada,repeticion,VL-74594-CRWD-C,257.5,2026-12-11,1,0,4,minusculas,
 2026-12-07 20:23:09,MSFT,CALL,OTM,95%,,VICENTE_LUZ,74608,VL-74608-MSFT-C,valida,,,495,2027-01-15,1,1,4,mayusculas,
 2026-12-07 20:41:40,MSFT,CALL,OTM,95%,,VICENTE_LUZ,74609,VL-74609-MSFT-C,descartada,sin_estructura,,,,2,1,4,mayusculas,
+2026-12-08 14:24:10,AMZN,CALL,OTM,95%,,VICENTE_LUZ,74626,VL-74626-AMZN-C,valida,,,270,2026-12-18,2,0,4,mayusculas,
+2026-12-08 14:26:28,XLU,PUT,OTM,95%,,VICENTE_LUZ,74635,VL-74635-XLU-P,descartada,sin_estructura,,,,3,0,4,mayusculas,
+2026-12-08 20:11:43,TQQQ,CALL,OTM,95%,1.13,VICENTE_LUZ,74652,VL-74652-TQQQ-C,valida,,,60,2026-12-31,1,0,4,minusculas,
+2026-12-08 20:15:20,UBER,CALL,OTM,95%,0.51,VICENTE_LUZ,74653,VL-74653-UBER-C,valida,,,64,2026-12-11,2,0,4,mayusculas,
