@@ -1,13 +1,13 @@
 # Hitos de Decisión
 
-_Actualizado: 2026-12-14 UTC · generado por scripts/5_generate_reports.py · hitos por canal (PROTOCOLO §5); universo de Vicente Luz según docs/ADENDA-01-UNIVERSO.md_
+_Actualizado: 2026-12-15 UTC · generado por scripts/5_generate_reports.py · hitos por canal (PROTOCOLO §5); universo de Vicente Luz según docs/ADENDA-01-UNIVERSO.md_
 
 _Gravity Zone suspendido desde el 2026-11-24 (docs/ADENDA-02-GRAVITY.md): solo se testea Vicente Luz._
 
 ## Vicente Luz
-- Señales válidas: 193
-- Alarma (100): ALCANZADA (193/100) · fecha estimada: alcanzado
-  - Retorno neto sin costo bancario: -17.1% · Acción: REVISAR PROTOCOLO: retorno sin costo bancario < 5%.
-- Decisión final (300): PENDIENTE (193/300) · fecha estimada: 2027-01-22 (proyección al ritmo actual: 19.2 por semana)
-  - Retorno neto con costo bancario (criterio §6): -31.4% · Acción: Si el retorno neto con costo bancario es < 10%, se rechaza.
-- Operaciones: 175 cerradas · 17 abiertas · 1 pendientes · 0 sin precio
+- Señales válidas: 195
+- Alarma (100): ALCANZADA (195/100) · fecha estimada: alcanzado
+  - Retorno neto sin costo bancario: -17.3% · Acción: REVISAR PROTOCOLO: retorno sin costo bancario < 5%.
+- Decisión final (300): PENDIENTE (195/300) · fecha estimada: 2027-01-22 (proyección al ritmo actual: 19.2 por semana)
+  - Retorno neto con costo bancario (criterio §6): -31.6% · Acción: Si el retorno neto con costo bancario es < 10%, se rechaza.
+- Operaciones: 176 cerradas · 19 abiertas · 0 pendientes · 0 sin precio

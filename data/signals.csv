@@ -455,3 +455,6 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-14 20:35:41,TLT,CALL,OTM,95%,,VICENTE_LUZ,74825,VL-74825-TLT-C,valida,,,82,2027-01-29,1,0,4,minusculas,
 2026-12-14 20:45:59,AAPL,CALL,OTM,95%,4.25,VICENTE_LUZ,74826,VL-74826-AAPL-C,valida,,,340,2026-12-31,1,0,4,minusculas,
 2026-12-14 20:49:37,ORCL,CALL,OTM,95%,,VICENTE_LUZ,74827,VL-74827-ORCL-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-15 14:19:44,SPY,CALL,OTM,95%,,VICENTE_LUZ,74832,VL-74832-SPY-C,valida,,,706,2026-12-15,3,0,4,mayusculas,
+2026-12-15 14:43:34,NVDA,CALL,OTM,95%,,VICENTE_LUZ,74840,VL-74840-NVDA-C,valida,,,124,2026-12-16,2,1,4,mayusculas,
+2026-12-15 14:45:45,TSLA,CALL,OTM,95%,,VICENTE_LUZ,74842,VL-74842-TSLA-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
