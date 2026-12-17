@@ -8,6 +8,6 @@ _Gravity Zone suspendido desde el 2026-11-24 (docs/ADENDA-02-GRAVITY.md): solo s
 - Señales válidas: 198
 - Alarma (100): ALCANZADA (198/100) · fecha estimada: alcanzado
   - Retorno neto sin costo bancario: -18.5% · Acción: REVISAR PROTOCOLO: retorno sin costo bancario < 5%.
-- Decisión final (300): PENDIENTE (198/300) · fecha estimada: 2027-01-23 (proyección al ritmo actual: 19.1 por semana)
+- Decisión final (300): PENDIENTE (198/300) · fecha estimada: 2027-01-24 (proyección al ritmo actual: 19.0 por semana)
   - Retorno neto con costo bancario (criterio §6): -32.5% · Acción: Si el retorno neto con costo bancario es < 10%, se rechaza.
 - Operaciones: 185 cerradas · 13 abiertas · 0 pendientes · 0 sin precio
