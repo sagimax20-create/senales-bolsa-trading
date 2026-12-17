@@ -466,3 +466,7 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-15 20:17:18,AMD,CALL,OTM,95%,,VICENTE_LUZ,74849,VL-74849-AMD-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-15 20:19:47,QUBT,CALL,OTM,95%,,VICENTE_LUZ,74851,VL-74851-QUBT-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-15 20:32:21,SOXL,CALL,OTM,95%,,VICENTE_LUZ,74852,VL-74852-SOXL-C,valida,,,30,2029-01,1,0,4,minusculas,
+2026-12-16 20:15:03,NVDA,CALL,OTM,95%,,VICENTE_LUZ,74869,VL-74869-NVDA-C,descartada,repeticion,VL-74789-NVDA-C,140,2026-12-24,2,1,4,mayusculas,
+2026-12-16 20:22:58,HIMS,CALL,OTM,95%,,VICENTE_LUZ,74870,VL-74870-HIMS-C,valida,,,12.5,2026-12-18,1,0,4,minusculas,
+2026-12-16 20:39:01,AAPL,CALL,OTM,95%,4.25,VICENTE_LUZ,74871,VL-74871-AAPL-C,descartada,repeticion,VL-74826-AAPL-C,340,2026-12-31,1,0,4,minusculas,
+2026-12-16 20:52:20,NVDA,CALL,OTM,95%,,VICENTE_LUZ,74875,VL-74875-NVDA-C,descartada,sin_estructura,,,,2,1,4,mayusculas,
