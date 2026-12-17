@@ -306,7 +306,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-17 00:35:28",
+  "prices_last_fetch": "2026-12-17 06:35:05",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -389,6 +389,7 @@
     "VICENTE_LUZ|VL-74764-APP-C|vl",
     "VICENTE_LUZ|VL-74824-RIOT-C|vl",
     "VICENTE_LUZ|VL-74825-TLT-C|vl",
+    "VICENTE_LUZ|VL-74840-NVDA-C|vl",
     "VICENTE_LUZ|VL-74852-SOXL-C|vl"
   ]
 }
