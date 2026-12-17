@@ -470,3 +470,6 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-16 20:22:58,HIMS,CALL,OTM,95%,,VICENTE_LUZ,74870,VL-74870-HIMS-C,valida,,,12.5,2026-12-18,1,0,4,minusculas,
 2026-12-16 20:39:01,AAPL,CALL,OTM,95%,4.25,VICENTE_LUZ,74871,VL-74871-AAPL-C,descartada,repeticion,VL-74826-AAPL-C,340,2026-12-31,1,0,4,minusculas,
 2026-12-16 20:52:20,NVDA,CALL,OTM,95%,,VICENTE_LUZ,74875,VL-74875-NVDA-C,descartada,sin_estructura,,,,2,1,4,mayusculas,
+2026-12-17 14:55:32,MARA,CALL,OTM,95%,,VICENTE_LUZ,74915,VL-74915-MARA-C,descartada,sin_estructura,,,,2,1,4,mayusculas,
+2026-12-17 15:02:49,COIN,CALL,OTM,95%,,VICENTE_LUZ,74916,VL-74916-COIN-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-17 17:39:27,GOOGL,CALL,OTM,95%,5.8,VICENTE_LUZ,74930,VL-74930-GOOGL-C,valida,,,300,2027-01-29,1,0,4,minusculas,
