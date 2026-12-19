@@ -336,7 +336,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-19 01:45:46",
+  "prices_last_fetch": "2026-12-19 07:04:24",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -392,6 +392,7 @@
     "VICENTE_LUZ|VL-73850-NVDL-C|vl",
     "VICENTE_LUZ|VL-73856-AEHR-C|vl",
     "VICENTE_LUZ|VL-73857-URA-C|vl",
+    "VICENTE_LUZ|VL-73959-BB-C|vl",
     "VICENTE_LUZ|VL-74032-XRT-C|vl",
     "VICENTE_LUZ|VL-74040-USO-P|vl",
     "VICENTE_LUZ|VL-74056-HOOD-C|vl",
@@ -419,10 +420,12 @@
     "VICENTE_LUZ|VL-74762-META-C|vl",
     "VICENTE_LUZ|VL-74763-AVGO-C|vl",
     "VICENTE_LUZ|VL-74764-APP-C|vl",
+    "VICENTE_LUZ|VL-74789-NVDA-C|vl",
     "VICENTE_LUZ|VL-74824-RIOT-C|vl",
     "VICENTE_LUZ|VL-74825-TLT-C|vl",
     "VICENTE_LUZ|VL-74840-NVDA-C|vl",
     "VICENTE_LUZ|VL-74852-SOXL-C|vl",
-    "VICENTE_LUZ|VL-74870-HIMS-C|vl"
+    "VICENTE_LUZ|VL-74870-HIMS-C|vl",
+    "VICENTE_LUZ|VL-74939-CRWD-C|vl"
   ]
 }
