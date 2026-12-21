@@ -486,3 +486,7 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-18 19:44:44,RKLB,CALL,OTM,95%,,VICENTE_LUZ,74990,VL-74990-RKLB-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-18 19:55:09,AMC,CALL,OTM,95%,,VICENTE_LUZ,74991,VL-74991-AMC-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-18 20:58:51,RGTI,CALL,OTM,95%,,VICENTE_LUZ,74992,VL-74992-RGTI-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-21 14:20:39,MARA,CALL,OTM,95%,,VICENTE_LUZ,75004,VL-75004-MARA-C,valida,,,5,2026-12-31,2,1,4,mayusculas,
+2026-12-21 14:54:30,MSFT,CALL,OTM,95%,,VICENTE_LUZ,75016,VL-75016-MSFT-C,descartada,sin_estructura,,,,2,1,4,mayusculas,
+2026-12-21 15:16:20,RKLB,CALL,OTM,95%,0.32,VICENTE_LUZ,75018,VL-75018-RKLB-C,valida,,,69,2026-12-24,2,0,4,mayusculas,
+2026-12-21 15:18:45,COIN,CALL,OTM,95%,,VICENTE_LUZ,75019,VL-75019-COIN-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
