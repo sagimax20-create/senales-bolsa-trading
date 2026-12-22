@@ -499,3 +499,7 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-21 20:34:28,NVDL,CALL,OTM,95%,2.25,VICENTE_LUZ,75035,VL-75035-NVDL-C,valida,,,10,2027-03-19,1,0,4,minusculas,
 2026-12-21 20:42:34,NFLX,CALL,OTM,95%,2.03,VICENTE_LUZ,75036,VL-75036-NFLX-C,valida,,,70,2027-02-19,1,0,4,minusculas,
 2026-12-21 20:46:27,RIVN,CALL,OTM,95%,,VICENTE_LUZ,75037,VL-75037-RIVN-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-22 14:34:27,SPY,PUT,OTM,95%,,VICENTE_LUZ,75058,VL-75058-SPY-P,descartada,direccion_ambigua,,727,2026-12-22,4,0,4,mayusculas,
+2026-12-22 14:34:27,SPY,CALL,OTM,95%,,VICENTE_LUZ,75058,VL-75058-SPY-C,descartada,direccion_ambigua,,730,2026-12-22,9,0,4,mayusculas,
+2026-12-22 17:17:30,KRE,CALL,OTM,95%,3.15,VICENTE_LUZ,75059,VL-75059-KRE-C,valida,,,60,2027-02-19,1,0,4,mayusculas,
+2026-12-22 18:33:36,QQQ,CALL,OTM,95%,1.45,VICENTE_LUZ,75062,VL-75062-QQQ-C,valida,,,680,2026-12-29,1,0,4,minusculas,
