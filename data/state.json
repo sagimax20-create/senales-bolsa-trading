@@ -301,6 +301,7 @@
     "VICENTE_LUZ|VL-74608-MSFT-C|50",
     "VICENTE_LUZ|VL-74608-MSFT-C|75",
     "VICENTE_LUZ|VL-74626-AMZN-C|25",
+    "VICENTE_LUZ|VL-74626-AMZN-C|50",
     "VICENTE_LUZ|VL-74652-TQQQ-C|25",
     "VICENTE_LUZ|VL-74659-CVNA-C|25",
     "VICENTE_LUZ|VL-74712-PPLT-C|25",
@@ -347,11 +348,12 @@
     "VICENTE_LUZ|VL-74934-AAPL-C|75",
     "VICENTE_LUZ|VL-74939-CRWD-C|25",
     "VICENTE_LUZ|VL-74988-MSFT-C|25",
+    "VICENTE_LUZ|VL-74989-AMZN-C|25",
     "VICENTE_LUZ|VL-75036-NFLX-C|25"
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-22 19:12:50",
+  "prices_last_fetch": "2026-12-22 23:53:50",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -362,7 +364,7 @@
   },
   "reprocessed_at": "2026-11-24 15:19:10",
   "symbols_updated_at": "2026-12-22 19:12:47",
-  "telegram_last_message_id": 75062,
+  "telegram_last_message_id": 75091,
   "vl_notified": [
     "VICENTE_LUZ|VL-72882-FCX-C|vl",
     "VICENTE_LUZ|VL-72887-MSFT-C|vl",
