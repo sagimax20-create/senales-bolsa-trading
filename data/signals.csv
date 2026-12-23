@@ -512,3 +512,7 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-22 20:41:14,COIN,CALL,OTM,95%,48,VICENTE_LUZ,75073,VL-75073-COIN-C,descartada,repeticion,VL-75030-COIN-C,90,2029-06,1,0,4,minusculas,
 2026-12-22 20:49:39,USAR,CALL,OTM,95%,,VICENTE_LUZ,75075,VL-75075-USAR-C,descartada,sin_estructura,,,,1,0,4,cashtag,
 2026-12-22 20:50:13,USAR,CALL,OTM,95%,,VICENTE_LUZ,75076,VL-75076-USAR-C,valida,,,6,2026-12-31,1,0,4,minusculas,
+2026-12-23 14:42:59,PLTR,CALL,OTM,95%,,VICENTE_LUZ,75100,VL-75100-PLTR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-23 15:37:42,MP,CALL,OTM,95%,,VICENTE_LUZ,75104,VL-75104-MP-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-23 16:00:03,RIOT,CALL,OTM,95%,,VICENTE_LUZ,75107,VL-75107-RIOT-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-23 16:02:45,UUUU,CALL,OTM,95%,,VICENTE_LUZ,75108,VL-75108-UUUU-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
