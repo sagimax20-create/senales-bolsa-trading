@@ -5,9 +5,9 @@ _Actualizado: 2026-12-23 UTC · generado por scripts/5_generate_reports.py · hi
 _Gravity Zone suspendido desde el 2026-11-24 (docs/ADENDA-02-GRAVITY.md): solo se testea Vicente Luz._
 
 ## Vicente Luz
-- Señales válidas: 214
-- Alarma (100): ALCANZADA (214/100) · fecha estimada: alcanzado
+- Señales válidas: 215
+- Alarma (100): ALCANZADA (215/100) · fecha estimada: alcanzado
   - Retorno neto sin costo bancario: -15.8% · Acción: REVISAR PROTOCOLO: retorno sin costo bancario < 5%.
-- Decisión final (300): PENDIENTE (214/300) · fecha estimada: 2027-01-24 (proyección al ritmo actual: 18.9 por semana)
+- Decisión final (300): PENDIENTE (215/300) · fecha estimada: 2027-01-24 (proyección al ritmo actual: 18.9 por semana)
   - Retorno neto con costo bancario (criterio §6): -30.3% · Acción: Si el retorno neto con costo bancario es < 10%, se rechaza.
-- Operaciones: 196 cerradas · 18 abiertas · 0 pendientes · 0 sin precio
+- Operaciones: 196 cerradas · 19 abiertas · 0 pendientes · 0 sin precio
