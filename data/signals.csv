@@ -518,3 +518,5 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-23 16:02:45,UUUU,CALL,OTM,95%,,VICENTE_LUZ,75108,VL-75108-UUUU-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-23 20:18:14,MSTR,CALL,OTM,95%,,VICENTE_LUZ,75128,VL-75128-MSTR-C,valida,,,62,2026-12-24,1,0,4,mayusculas,
 2026-12-23 20:39:29,BMNR,CALL,OTM,95%,,VICENTE_LUZ,75132,VL-75132-BMNR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-24 14:17:42,SPY,CALL,OTM,95%,,VICENTE_LUZ,75136,VL-75136-SPY-C,valida,,,740,2026-12-24,3,0,4,mayusculas,
+2026-12-24 16:42:27,HOOD,CALL,OTM,95%,,VICENTE_LUZ,75160,VL-75160-HOOD-C,valida,,,80,2026-12-31,1,0,4,minusculas,

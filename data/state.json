@@ -311,6 +311,7 @@
     "VICENTE_LUZ|VL-74713-WFC-P|75",
     "VICENTE_LUZ|VL-74714-NVDL-C|25",
     "VICENTE_LUZ|VL-74714-NVDL-C|50",
+    "VICENTE_LUZ|VL-74762-META-C|100",
     "VICENTE_LUZ|VL-74762-META-C|25",
     "VICENTE_LUZ|VL-74762-META-C|50",
     "VICENTE_LUZ|VL-74762-META-C|75",
@@ -349,14 +350,19 @@
     "VICENTE_LUZ|VL-74939-CRWD-C|25",
     "VICENTE_LUZ|VL-74988-MSFT-C|25",
     "VICENTE_LUZ|VL-74989-AMZN-C|25",
+    "VICENTE_LUZ|VL-75032-MSTR-C|25",
+    "VICENTE_LUZ|VL-75032-MSTR-C|50",
     "VICENTE_LUZ|VL-75036-NFLX-C|25",
+    "VICENTE_LUZ|VL-75036-NFLX-C|50",
     "VICENTE_LUZ|VL-75059-KRE-C|25",
+    "VICENTE_LUZ|VL-75059-KRE-C|50",
     "VICENTE_LUZ|VL-75076-USAR-C|25",
-    "VICENTE_LUZ|VL-75076-USAR-C|50"
+    "VICENTE_LUZ|VL-75076-USAR-C|50",
+    "VICENTE_LUZ|VL-75128-MSTR-C|25"
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-24 11:22:49",
+  "prices_last_fetch": "2026-12-24 17:55:19",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -367,7 +373,7 @@
   },
   "reprocessed_at": "2026-11-24 15:19:10",
   "symbols_updated_at": "2026-12-22 19:12:47",
-  "telegram_last_message_id": 75134,
+  "telegram_last_message_id": 75160,
   "vl_notified": [
     "VICENTE_LUZ|VL-72882-FCX-C|vl",
     "VICENTE_LUZ|VL-72887-MSFT-C|vl",
@@ -454,6 +460,7 @@
     "VICENTE_LUZ|VL-75035-NVDL-C|vl",
     "VICENTE_LUZ|VL-75059-KRE-C|vl",
     "VICENTE_LUZ|VL-75068-RIOT-C|vl",
-    "VICENTE_LUZ|VL-75076-USAR-C|vl"
+    "VICENTE_LUZ|VL-75076-USAR-C|vl",
+    "VICENTE_LUZ|VL-75136-SPY-C|vl"
   ]
 }
