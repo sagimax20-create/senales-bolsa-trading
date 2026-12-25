@@ -362,7 +362,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-25 02:48:20",
+  "prices_last_fetch": "2026-12-25 09:35:48",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -459,8 +459,10 @@
     "VICENTE_LUZ|VL-75032-MSTR-C|vl",
     "VICENTE_LUZ|VL-75035-NVDL-C|vl",
     "VICENTE_LUZ|VL-75059-KRE-C|vl",
+    "VICENTE_LUZ|VL-75062-QQQ-C|vl",
     "VICENTE_LUZ|VL-75068-RIOT-C|vl",
     "VICENTE_LUZ|VL-75076-USAR-C|vl",
+    "VICENTE_LUZ|VL-75128-MSTR-C|vl",
     "VICENTE_LUZ|VL-75136-SPY-C|vl"
   ]
 }
