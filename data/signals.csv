@@ -522,3 +522,5 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-24 16:42:27,HOOD,CALL,OTM,95%,,VICENTE_LUZ,75160,VL-75160-HOOD-C,valida,,,80,2026-12-31,1,0,4,minusculas,
 2026-12-28 14:22:29,USAR,CALL,OTM,95%,,VICENTE_LUZ,75173,VL-75173-USAR-C,valida,,,6,2027-01-08,2,0,4,mayusculas,
 2026-12-28 15:10:22,MP,CALL,OTM,95%,,VICENTE_LUZ,75176,VL-75176-MP-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-28 19:52:10,GPRO,CALL,OTM,95%,,VICENTE_LUZ,75181,VL-75181-GPRO-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-28 20:21:29,USAR,CALL,OTM,95%,,VICENTE_LUZ,75182,VL-75182-USAR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
