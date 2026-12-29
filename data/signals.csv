@@ -524,3 +524,8 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-28 15:10:22,MP,CALL,OTM,95%,,VICENTE_LUZ,75176,VL-75176-MP-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-28 19:52:10,GPRO,CALL,OTM,95%,,VICENTE_LUZ,75181,VL-75181-GPRO-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-28 20:21:29,USAR,CALL,OTM,95%,,VICENTE_LUZ,75182,VL-75182-USAR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 14:42:38,USAR,CALL,OTM,95%,,VICENTE_LUZ,75192,VL-75192-USAR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 14:46:06,PLTR,CALL,OTM,95%,,VICENTE_LUZ,75193,VL-75193-PLTR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 15:03:58,MP,CALL,OTM,95%,,VICENTE_LUZ,75194,VL-75194-MP-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 15:34:16,RGTI,CALL,OTM,95%,,VICENTE_LUZ,75195,VL-75195-RGTI-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 15:37:00,CRWD,CALL,OTM,95%,,VICENTE_LUZ,75196,VL-75196-CRWD-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
