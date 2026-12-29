@@ -529,3 +529,4 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-29 15:03:58,MP,CALL,OTM,95%,,VICENTE_LUZ,75194,VL-75194-MP-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-29 15:34:16,RGTI,CALL,OTM,95%,,VICENTE_LUZ,75195,VL-75195-RGTI-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-29 15:37:00,CRWD,CALL,OTM,95%,,VICENTE_LUZ,75196,VL-75196-CRWD-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-29 20:48:46,MSTR,CALL,OTM,95%,,VICENTE_LUZ,75198,VL-75198-MSTR-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
