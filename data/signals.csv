@@ -533,3 +533,4 @@ timestamp,ticker,signal_type,option_type,strike_type,price_recommended,channel,m
 2026-12-30 14:47:49,AAL,CALL,OTM,95%,,VICENTE_LUZ,75199,VL-75199-AAL-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-30 15:03:24,TSLA,CALL,OTM,95%,,VICENTE_LUZ,75204,VL-75204-TSLA-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
 2026-12-30 16:07:49,AAL,CALL,OTM,95%,,VICENTE_LUZ,75210,VL-75210-AAL-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
+2026-12-30 20:37:57,BB,CALL,OTM,95%,,VICENTE_LUZ,75211,VL-75211-BB-C,descartada,sin_estructura,,,,2,0,4,mayusculas,
