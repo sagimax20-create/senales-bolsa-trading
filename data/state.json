@@ -367,7 +367,7 @@
   ],
   "ops_version": 4,
   "parser_version": 4,
-  "prices_last_fetch": "2026-12-30 02:58:54",
+  "prices_last_fetch": "2026-12-30 10:34:50",
   "reprocess_stats": {
     "candidatas": 351,
     "correos_enmascarados_log": 0,
@@ -460,6 +460,7 @@
     "VICENTE_LUZ|VL-74852-SOXL-C|vl",
     "VICENTE_LUZ|VL-74870-HIMS-C|vl",
     "VICENTE_LUZ|VL-74939-CRWD-C|vl",
+    "VICENTE_LUZ|VL-75004-MARA-C|vl",
     "VICENTE_LUZ|VL-75030-COIN-C|vl",
     "VICENTE_LUZ|VL-75032-MSTR-C|vl",
     "VICENTE_LUZ|VL-75035-NVDL-C|vl",
